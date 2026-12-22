@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719",
-      "source": {
-        "revision": "1c986e6c5eca27300fd80c4fecd75cf5d17b3daa",
-        "path": "README.md",
-        "sha256": "93d7d11d0e02cbf87b31ecc9c03f1e04bc4f2f131ed018aa84cc4699c6275012",
-        "authors": [
-          "Lean4Human publishing guide contributors"
-        ],
-        "locator": "Publishing guide, Adding zero to a natural number",
-        "prior_credit": "The statement is the standard right identity for natural-number addition."
-      },
       "reading": {
         "en": {
           "statement": "For every natural number n, n + 0 = n.",
@@ -35,7 +23,43 @@
           "title": "预发验证样例 自然数加零",
           "value": "它给出任意自然数与零相加的结果。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero is included. Adding zero to zero gives zero, and the same equation holds at every successor.",
+        "correspondence": {
+          "conclusion": "Adding the natural number zero to the right of n gives back n.",
+          "correspondence": "The binder ranges over all natural numbers and its body equates the sum with the same number. The zero is the right summand.",
+          "definitions": "The Lean type Nat denotes the natural numbers. Addition is ordinary natural number addition.",
+          "hypotheses": "There are no hypotheses other than membership in the natural numbers.",
+          "reviewer": "site-review-PD3Cus8susCafHU0TMUaq3lKsNLA1asrHjqB5Vx1KEA",
+          "scope": "The Lean4Human publishing guide contributors use the standard right identity for addition as a publishing example. This staging exercise makes no research claim.",
+          "source_statement": "For every natural number n, n + 0 = n."
+        },
+        "dependencies": "The definitions of Nat, addition, zero and equality suffice for the proposition.",
+        "domains": "Every natural number n is quantified exactly once, including zero.",
+        "evidence": {
+          "audit_sha256": "2d1cf6b78deb7ec5e03ef252cd5903d03aba5f1805ea1d0f19f896dc430c25ed",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d80da056615ac14e00d6a5e0ef95ca1a02e42fbd49ca4c5896bfe0e9d0b54b6c"
+        },
+        "nonvacuity": "The domain contains zero and one, so the universal statement has actual instances.",
+        "preparer": "site-publication-1c986e6c5eca27300fd80c4fecd75cf5d17b3daa",
+        "reviewer": "site-review-PD3Cus8susCafHU0TMUaq3lKsNLA1asrHjqB5Vx1KEA",
+        "source_sha256": "93d7d11d0e02cbf87b31ecc9c03f1e04bc4f2f131ed018aa84cc4699c6275012",
+        "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
+      },
+      "source": {
+        "authors": [
+          "Lean4Human publishing guide contributors"
+        ],
+        "locator": "Publishing guide, Adding zero to a natural number",
+        "path": "README.md",
+        "prior_credit": "The statement is the standard right identity for natural-number addition.",
+        "revision": "1c986e6c5eca27300fd80c4fecd75cf5d17b3daa",
+        "sha256": "93d7d11d0e02cbf87b31ecc9c03f1e04bc4f2f131ed018aa84cc4699c6275012"
+      },
+      "state": "ready",
+      "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
     }
   }
 }
