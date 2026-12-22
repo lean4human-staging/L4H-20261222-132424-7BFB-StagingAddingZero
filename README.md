@@ -1,3 +1,19 @@
+# Staging example for adding zero to a natural number
+
+## Original statement
+
+For every natural number n, n + 0 = n.
+
+## Source or original work
+
+Lean4Human publishing guide example for staging template verification only.
+
+## Definitions and assumptions
+
+The variable n is a natural number, and + is natural-number addition.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
