@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human-staging/L4H-20261222-132424-7BFB-StagingAddingZero",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719",
+      "source": {
+        "revision": "1c986e6c5eca27300fd80c4fecd75cf5d17b3daa",
+        "path": "README.md",
+        "sha256": "93d7d11d0e02cbf87b31ecc9c03f1e04bc4f2f131ed018aa84cc4699c6275012",
+        "authors": [
+          "Lean4Human publishing guide contributors"
+        ],
+        "locator": "Publishing guide, Adding zero to a natural number",
+        "prior_credit": "The statement is the standard right identity for natural-number addition."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every natural number n, n + 0 = n.",
+          "title": "Staging example for adding zero to a natural number",
+          "value": "It computes the sum of any natural number and zero."
+        },
+        "zh": {
+          "statement": "任意自然数 n 都满足 n + 0 = n。",
+          "title": "预发验证样例 自然数加零",
+          "value": "它给出任意自然数与零相加的结果。"
+        }
+      }
+    }
+  }
 }
