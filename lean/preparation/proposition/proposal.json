@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For every natural number n, n + 0 = n.",
+      "id": "scope",
+      "lean_fragment": "∀ n : Nat, n + 0 = n",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-1c986e6c5eca27300fd80c4fecd75cf5d17b3daa",
+  "reading": {
+    "en": {
+      "contribution": "This staging run checks that the template preserves the statement through admission.",
+      "credit": "The Lean4Human publishing guide contributors supplied this example of the right identity for natural number addition.",
+      "motivation": "This staging example checks the publication path with a familiar equation.",
+      "statement": "For every natural number n, n + 0 = n.",
+      "title": "Staging example for adding zero to a natural number"
+    },
+    "zh": {
+      "contribution": "这次预发测试检查新模板在准入过程中是否保留原命题。",
+      "credit": "Lean4Human 发布指南贡献者提供了自然数加零的标准示例。",
+      "motivation": "用基础算术等式验证预发环境中的题面发布流程。",
+      "statement": "任意自然数 n 都满足 n + 0 = n。",
+      "title": "预发验证样例 自然数加零"
+    }
+  },
+  "repository": "lean4human-staging/L4H-20261222-132424-7BFB-StagingAddingZero",
+  "review_scope": {
+    "boundary_cases": "Zero is included. Adding zero to zero gives zero, and the same equation holds at every successor.",
+    "correspondence": {
+      "conclusion": "Adding the natural number zero to the right of n gives back n.",
+      "correspondence": "The binder ranges over all natural numbers and its body equates the sum with the same number. The zero is the right summand.",
+      "definitions": "The Lean type Nat denotes the natural numbers. Addition is ordinary natural number addition.",
+      "hypotheses": "There are no hypotheses other than membership in the natural numbers.",
+      "reviewer": "site-review-PD3Cus8susCafHU0TMUaq3lKsNLA1asrHjqB5Vx1KEA",
+      "scope": "The Lean4Human publishing guide contributors use the standard right identity for addition as a publishing example. This staging exercise makes no research claim.",
+      "source_statement": "For every natural number n, n + 0 = n."
+    },
+    "dependencies": "The definitions of Nat, addition, zero and equality suffice for the proposition.",
+    "domains": "Every natural number n is quantified exactly once, including zero.",
+    "nonvacuity": "The domain contains zero and one, so the universal statement has actual instances.",
+    "preparer": "site-publication-1c986e6c5eca27300fd80c4fecd75cf5d17b3daa",
+    "reviewer": "site-review-PD3Cus8susCafHU0TMUaq3lKsNLA1asrHjqB5Vx1KEA",
+    "source_sha256": "93d7d11d0e02cbf87b31ecc9c03f1e04bc4f2f131ed018aa84cc4699c6275012",
+    "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Lean4Human publishing guide contributors"
+    ],
+    "locator": "Publishing guide, Adding zero to a natural number",
+    "path": "README.md",
+    "prior_credit": "The statement is the standard right identity for natural-number addition.",
+    "revision": "1c986e6c5eca27300fd80c4fecd75cf5d17b3daa",
+    "sha256": "93d7d11d0e02cbf87b31ecc9c03f1e04bc4f2f131ed018aa84cc4699c6275012"
+  },
+  "source_digest": "93d7d11d0e02cbf87b31ecc9c03f1e04bc4f2f131ed018aa84cc4699c6275012",
+  "sources": {
+    "README.md": {
+      "sha256": "93d7d11d0e02cbf87b31ecc9c03f1e04bc4f2f131ed018aa84cc4699c6275012"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∀ n : Nat, n + 0 = n\n)\n",
+    "state": "preparing",
+    "target_digest": "23798edfbb000495bce2eefe4c76cca9b75c79091b10f9c4c1bf3d8b4566f719"
+  },
+  "target_id": "proposition"
+}

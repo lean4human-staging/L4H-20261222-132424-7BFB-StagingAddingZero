@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero is included. Adding zero to zero gives zero, and the same equation holds at every successor.",
+      "clause": "scope",
+      "conclusion": "Adding the natural number zero to the right of n gives back n.",
+      "definitions": "The Lean type Nat denotes the natural numbers. Addition is ordinary natural number addition.",
+      "dependencies": "The definitions of Nat, addition, zero and equality suffice for the proposition.",
+      "hypotheses": "There are no hypotheses other than membership in the natural numbers.",
+      "nonvacuity": "The domain contains zero and one, so the universal statement has actual instances.",
+      "quantifiers": "Every natural number n is quantified exactly once, including zero.",
+      "scope_and_credit": "The Lean4Human publishing guide contributors use the standard right identity for addition as a publishing example. This staging exercise makes no research claim.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d80da056615ac14e00d6a5e0ef95ca1a02e42fbd49ca4c5896bfe0e9d0b54b6c",
+  "repository": "lean4human-staging/L4H-20261222-132424-7BFB-StagingAddingZero",
+  "reviewer_operation": "site-review-PD3Cus8susCafHU0TMUaq3lKsNLA1asrHjqB5Vx1KEA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The guide asks for one equation for every natural number, with zero on the right of addition. The frozen Lean statement has the same single universal binder, the same operand order, and no extra assumption. This includes zero itself.",
+  "source_digest": "93d7d11d0e02cbf87b31ecc9c03f1e04bc4f2f131ed018aa84cc4699c6275012",
+  "target_id": "proposition"
+}
